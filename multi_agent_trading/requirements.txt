@@ -1,0 +1,16 @@
+yfinance
+numpy
+pandas
+numpy
+pyarrow       
+ta               
+gymnasium        
+stable-baselines3 
+torch==2.10.0 --index-url https://download.pytorch.org/whl/cu128         
+scikit-learn     
+scipy
+streamlit
+plotly
+tqdm        # Progress bars during training
+matplotlib        # Fallback plotting
+tensorboard

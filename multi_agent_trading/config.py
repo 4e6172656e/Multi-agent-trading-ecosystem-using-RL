@@ -1,0 +1,44 @@
+"""Central configuration for Multi-Agent Trading Ecosystem."""
+
+TICKERS = ["INFY.NS", "ITC.NS", "RELIANCE.NS"]
+BENCHMARK_TICKER = "SPY"
+TRAIN_START = "2022-01-01"
+TRAIN_END   = "2024-12-31"
+TEST_START  = "2025-01-01"
+TEST_END    = "2025-12-31"
+INTERVAL    = "1d"
+
+INITIAL_BALANCE    = 100_000.0
+TRANSACTION_COST   = 0.001
+MAX_POSITION_RATIO = 0.25
+WINDOW_SIZE        = 20
+ACTIONS            = ["HOLD", "BUY", "SELL"]
+
+RSI_PERIOD  = 14
+MACD_FAST   = 12
+MACD_SLOW   = 26
+MACD_SIGNAL = 9
+SMA_SHORT   = 10
+SMA_LONG    = 50
+EMA_PERIOD  = 20
+BB_PERIOD   = 20
+BB_STD      = 2
+VOL_WINDOW  = 10
+
+ALGORITHM       = "PPO"
+PPO_TIMESTEPS   = 200_000
+DQN_TIMESTEPS   = 100_000
+LEARNING_RATE   = 3e-4
+BATCH_SIZE      = 64
+GAMMA           = 0.99
+N_STEPS         = 2048
+POLICY_KWARGS   = dict(net_arch=[256, 256])
+
+MAX_DRAWDOWN_PENALTY = 0.5
+VOLATILITY_PENALTY   = 0.2
+SHARPE_BONUS         = 0.3
+
+DATA_DIR    = "data"
+MODELS_DIR  = "models"
+RESULTS_DIR = "results"
+LOGS_DIR    = "logs"

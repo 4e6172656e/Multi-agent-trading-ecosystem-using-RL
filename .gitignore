@@ -1,0 +1,74 @@
+# =========================
+# Python
+# =========================
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# =========================
+# Virtual Environments
+# =========================
+venv/
+.venv/
+env/
+
+# =========================
+# Environment Variables (VERY IMPORTANT)
+# =========================
+.env
+.env.*
+
+# =========================
+# Editor / IDE
+# =========================
+.vscode/
+.idea/
+
+# =========================
+# Logs
+# =========================
+logs/
+*.log
+
+# =========================
+# Data & Models (ML)
+# =========================
+data/
+models/
+
+# Trained models (your case)
+*.NS
+*.ns
+*.pt
+*.pth
+*.h5
+
+# =========================
+# Build / Cache
+# =========================
+build/
+dist/
+.cache/
+
+# =========================
+# Node (if you add frontend/dashboard)
+# =========================
+node_modules/
+.next/
+out/
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Archives
+# =========================
+*.zip
+*.tar
+*.gz
+*.rar
